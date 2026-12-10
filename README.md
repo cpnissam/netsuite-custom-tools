@@ -4,7 +4,11 @@ Six Suitelets I designed and run in production at a Dubai-based audio retailer, 
 
 ![Item Search preview](preview-item-search.gif)
 
-**▶ Watch the 90-second demo:** *(drag `NetSuite-Custom-Tools-Demo.mp4` into this section when editing on GitHub. It will become a video player.)*
+### ▶ Watch the 90-second demo
+
+[![Watch the demo](thumbnail.jpg)](https://cpnissam.github.io/netsuite-custom-tools/)
+
+*Click the image to play the video.*
 
 > All screens in the demo are recreated with **sample data**. No company or customer data is shown.
 

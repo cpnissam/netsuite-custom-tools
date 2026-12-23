@@ -1,23 +1,55 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NetSuite Custom Business Tools – Demo · Nissam CP</title>
-<meta name="description" content="Nine NetSuite Suitelets (SuiteScript 2.1) built by Nissam CP – demo with sample data.">
-<style>
-body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(1200px 700px at 30% 10%,#1d3557,#0e1a2b 60%,#0a1320);color:#e8eef6;min-height:100vh}
-.wrap{max-width:1100px;margin:0 auto;padding:40px 20px}
-.k{color:#f2b33d;font-weight:700;letter-spacing:4px;font-size:13px}
-h1{font-size:40px;margin:10px 0 6px}p{color:#c9d7e8;font-size:17px;line-height:1.5}
-video{width:100%;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.55);margin-top:22px;background:#000}
-.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.tags span{border:1px solid #3c5a80;border-radius:20px;padding:7px 14px;font-size:14px;background:rgba(255,255,255,.04)}
-a{color:#f2b33d}.foot{margin-top:28px;font-size:14px;color:#8fa6c2}
-</style></head><body><div class="wrap">
-<div class="k">ORACLE NETSUITE · SUITESCRIPT 2.1</div>
-<h1>Custom Business Tools</h1>
-<p>Six Suitelets I built and run in production at a Dubai retail business: Item Search, Price List, Customer Statement, Vendor Statement, Quick Quote and VAT Report.</p>
-<video controls autoplay muted playsinline preload="auto" poster="thumbnail.jpg" src="NetSuite-Custom-Tools-Demo.mp4"></video>
-<h2 id="more" style="margin-top:46px;font-size:28px">New: Transaction Search, Serial Tracker &amp; Cheque Writer</h2>
-<p>Three more tools for accounts and logistics: search any order, invoice or journal as you type; trace every serial number from a PO to its customer and invoice; and print bank cheques straight from a Bill Payment.</p>
-<video controls muted playsinline preload="metadata" poster="thumbnail-more-tools.jpg" src="NetSuite-More-Tools-Demo.mp4"></video>
-<div class="tags"><span>SuiteQL / N/query</span><span>Suitelets &amp; User Events</span><span>Role-based access</span><span>UAE VAT</span><span>Serial tracing</span><span>Cheque printing</span><span>Sample data only</span></div>
-<p class="foot"><b>Nissam CP</b> · Oracle NetSuite Certified Administrator · <a href="https://github.com/cpnissam/netsuite-custom-tools">Code &amp; details on GitHub</a> · <a href="https://cpnissam.github.io">Portfolio</a> · <a href="https://www.linkedin.com/in/nissamcp">LinkedIn</a></p>
-</div></body></html>
+<title>NetSuite use cases · Nissam CP</title>
+<meta name="description" content="Ten everyday business problems and the NetSuite tools Nissam CP built to solve them. Short videos, sample data.">
+<meta property="og:title" content="Ten everyday problems, solved inside NetSuite"><meta property="og:description" content="Short videos of the NetSuite tools I built. Sample data."><meta property="og:image" content="https://cpnissam.github.io/netsuite-custom-tools/use-cases/daily-schedule.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><style>*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}body{margin:0;font:17px/1.6 Inter,"Segoe UI",Arial,sans-serif;background:#0b1522 radial-gradient(1200px 700px at 25% 0,#1d3557,#0e1a2b 60%,#0b1522) no-repeat;color:#e8eef6;min-height:100vh}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;line-height:1.12;letter-spacing:-.02em;margin:0;text-wrap:balance}p{margin:0;color:#c9d7e8}a{color:#f2b33d}
+a:focus-visible,video:focus-visible{outline:3px solid #f2b33d;outline-offset:3px}
+.top{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;padding:18px 0;font-size:15px}.top a{color:#e8eef6;text-decoration:none;font-weight:600}.top a:hover{color:#f2b33d}
+.foot{border-top:1px solid #24384f;margin-top:56px;padding:24px 0 40px;font-size:15px;color:#9db2ca}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}.hero{padding:36px 0 30px}.hero h1{font-size:clamp(36px,5.6vw,62px);font-weight:800;max-width:900px}.hero p{font-size:clamp(17px,1.7vw,20px);max-width:680px;margin-top:16px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}@media(max-width:940px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{display:flex;flex-direction:column;background:#13243a;border:1px solid #2a4260;border-radius:14px;overflow:hidden;color:#e8eef6;text-decoration:none;transition:transform .2s,border-color .2s}
+.card:hover,.card:focus-visible{transform:translateY(-4px);border-color:#f2b33d}
+.th{position:relative;aspect-ratio:16/9;background:#0b1522;overflow:hidden}.th img,.th video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:0 0;display:block}
+.pl{position:absolute;right:12px;bottom:12px;background:rgba(11,21,34,.88);color:#fff;border-radius:20px;padding:4px 12px 4px 10px;font-size:13px;font-weight:600;display:flex;align-items:center;gap:7px}.pl:before{content:"";border-left:9px solid #f2b33d;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.new{display:inline-block;margin-right:6px;background:#f2b33d;color:#14202e;border-radius:6px;padding:2px 10px;font-size:13px;font-weight:700}
+.tx{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}.nm{font-size:14px;color:#f2b33d;font-weight:600}.card h3{font-size:21px;margin:6px 0 8px}.card p{font-size:15.5px;line-height:1.5}.go{margin-top:auto;padding-top:14px;font-weight:600;font-size:15px}
+.feat{grid-column:1/-1;flex-direction:row}.feat .th{flex:0 0 56%}.feat .tx{padding:30px 34px;justify-content:center}.feat h3{font-size:clamp(26px,3vw,38px);margin:8px 0 12px}.feat p{font-size:17px}.feat .go{margin-top:0;padding-top:20px}
+@media(max-width:760px){.feat{flex-direction:column}.feat .th{flex:none}.feat .tx{padding:18px 20px 20px}}
+.full{margin-top:60px}.full h2{font-size:30px}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:20px}@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}.two video{width:100%;aspect-ratio:16/9;border-radius:12px;background:#000;display:block}.two p{font-size:15px;margin-top:8px}</style></head><body><div class="wrap">
+<div class="top"><a href="https://cpnissam.github.io">← Nissam CP · Portfolio</a><a href="https://github.com/cpnissam/netsuite-custom-tools">GitHub</a></div>
+<header class="hero"><h1>Ten everyday problems, solved inside NetSuite</h1><p>I built these tools for a Dubai retail business that uses them in its daily work. Pick a problem you recognise and watch it being solved.</p></header>
+<main class="grid">
+<a class="card feat" href="use-cases/daily-schedule.html" data-v="use-cases/daily-schedule.mp4"><span class="th"><img src="use-cases/daily-schedule-card.jpg" alt="Daily Schedule screen"><span class="pl">30 sec</span></span>
+<span class="tx"><span class="nm"><span class="new">New</span> Daily Schedule · Operations</span><h3>One click. The whole team knows.</h3><p>Tomorrow’s jobs, pasted into the team’s WhatsApp group as one clean picture.</p><span class="go">See the use case →</span></span></a>
+<a class="card" href="use-cases/item-search.html" data-v="use-cases/item-search.mp4"><span class="th"><img src="use-cases/item-search-card.jpg" alt="Item Search screen" loading="lazy"><span class="pl">16 sec</span></span>
+<span class="tx"><span class="nm">Item Search · Sales</span><h3>“Is it in stock?” Answered on the call.</h3><p>Stock by location, serial numbers, incoming orders and backorders on one screen.</p><span class="go">See the use case →</span></span></a>
+<a class="card" href="use-cases/quick-quote.html" data-v="use-cases/quick-quote.mp4"><span class="th"><img src="use-cases/quick-quote-card.jpg" alt="Quick Quote screen" loading="lazy"><span class="pl">16 sec</span></span>
+<span class="tx"><span class="nm">Quick Quote · Sales</span><h3>Customer waiting? Quote ready.</h3><p>Search, add to cart, create a real NetSuite quote.</p><span class="go">See the use case →</span></span></a>
+<a class="card" href="use-cases/price-list-check.html" data-v="use-cases/price-list-check.mp4"><span class="th"><img src="use-cases/price-list-check-card.jpg" alt="Price List Check screen" loading="lazy"><span class="pl">14 sec</span></span>
+<span class="tx"><span class="nm">Price List Check · Pricing</span><h3>The supplier changed prices. Which ones?</h3><p>Compare a supplier’s list with NetSuite and update only what changed.</p><span class="go">See the use case →</span></span></a>
+<a class="card" href="use-cases/customer-statement.html" data-v="use-cases/customer-statement.mp4"><span class="th"><img src="use-cases/customer-statement-card.jpg" alt="Customer Statement screen" loading="lazy"><span class="pl">13 sec</span></span>
+<span class="tx"><span class="nm">Customer Statement · Accounts</span><h3>“How much do they owe?” One button.</h3><p>Running balance and ageing, straight from the customer record.</p><span class="go">See the use case →</span></span></a>
+<a class="card" href="use-cases/vendor-statement.html" data-v="use-cases/vendor-statement.mp4"><span class="th"><img src="use-cases/vendor-statement-card.jpg" alt="Vendor Statement screen" loading="lazy"><span class="pl">12 sec</span></span>
+<span class="tx"><span class="nm">Vendor Statement · Accounts</span><h3>Supplier balance doesn’t match? Find out why.</h3><p>Bills, payments and open items on one page.</p><span class="go">See the use case →</span></span></a>
+<a class="card" href="use-cases/cheque-writer.html" data-v="use-cases/cheque-writer.mp4"><span class="th"><img src="use-cases/cheque-writer-card.jpg" alt="Cheque Writer screen" loading="lazy"><span class="pl">13 sec</span></span>
+<span class="tx"><span class="nm">Cheque Writer · Accounts</span><h3>NetSuite already knows the amount. Why type it again?</h3><p>Print a bank cheque straight from the Bill Payment.</p><span class="go">See the use case →</span></span></a>
+<a class="card" href="use-cases/vat-report.html" data-v="use-cases/vat-report.mp4"><span class="th"><img src="use-cases/vat-report-card.jpg" alt="VAT Report screen" loading="lazy"><span class="pl">14 sec</span></span>
+<span class="tx"><span class="nm">VAT Report · Tax and audit</span><h3>“Where did this number come from?” Click it.</h3><p>UAE VAT return boxes, each one checked against the ledger.</p><span class="go">See the use case →</span></span></a>
+<a class="card" href="use-cases/transaction-search.html" data-v="use-cases/transaction-search.mp4"><span class="th"><img src="use-cases/transaction-search-card.jpg" alt="Transaction Search screen" loading="lazy"><span class="pl">18 sec</span></span>
+<span class="tx"><span class="nm">Transaction Search · Accounts</span><h3>Which invoice was it? Just start typing.</h3><p>Orders, invoices, purchases and journals on one live screen.</p><span class="go">See the use case →</span></span></a>
+<a class="card" href="use-cases/serial-tracker.html" data-v="use-cases/serial-tracker.mp4"><span class="th"><img src="use-cases/serial-tracker-card.jpg" alt="Serial Tracker screen" loading="lazy"><span class="pl">13 sec</span></span>
+<span class="tx"><span class="nm">Serial Tracker · Logistics</span><h3>The shipment arrived. Where is every unit now?</h3><p>From purchase order to customer, serial by serial.</p><span class="go">See the use case →</span></span></a>
+</main>
+<section class="full" id="more"><h2>Prefer one longer video?</h2><div class="two">
+<div><video controls muted playsinline preload="none" poster="thumbnail.jpg" src="NetSuite-Custom-Tools-Demo.mp4"></video><p>Six tools in 90 seconds</p></div>
+<div><video controls muted playsinline preload="none" poster="thumbnail-more-tools.jpg" src="NetSuite-More-Tools-Demo.mp4"></video><p>Transaction Search, Serial Tracker and Cheque Writer, 45 seconds</p></div></div></section>
+<div class="foot"><b>Nissam CP</b> · Oracle NetSuite Certified Administrator, Dubai · <a href="https://cpnissam.github.io">Portfolio</a> · <a href="https://github.com/cpnissam/netsuite-custom-tools">GitHub</a> · <a href="https://www.linkedin.com/in/nissamcp">LinkedIn</a> · <a href="mailto:cpnissam@gmail.com">Email</a><br>All screens use sample data. No company, customer or bank data is shown.</div></div>
+<script>
+// Play a silent preview while the mouse is over a card
+if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches)document.querySelectorAll('.card').forEach(function(c){var v,t;
+c.addEventListener('mouseenter',function(){t=setTimeout(function(){v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.src=c.dataset.v;v.addEventListener('playing',function(){if(v)v.style.opacity=1});v.style.opacity=0;c.querySelector('img').after(v);v.play().catch(function(){})},250)});
+c.addEventListener('mouseleave',function(){clearTimeout(t);if(v){v.remove();v=null}})});
+</script></body></html>
